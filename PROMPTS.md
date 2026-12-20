@@ -1,58 +1,150 @@
-﻿# AI Usage Log — PROOF//ZERO
+﻿# \# AI Usage Log — PROOF//ZERO
 
-## Project Information
+# 
 
-- Project: PROOF//ZERO
-- Hackathon: Klymb AI Vibe Code Hackathon
-- Problem Statement: Context War
-- Development Approach: AI-assisted development
+# \## Project
 
-## AI Assistance Used
+# \*\*PROOF//ZERO — Adversarial Evidence Intelligence Engine\*\*
 
-### 1. Project Architecture
-- Planned the React and FastAPI architecture.
-- Organised backend modules and frontend components.
-- Discussed API request and response structures.
+# 
 
-### 2. Backend Development
-- Received implementation guidance for FastAPI endpoints.
-- Developed Pydantic request and response models.
-- Worked on policy resolution and decision-making logic.
-- Implemented evidence selection and evidence graph generation.
+# \*\*Hackathon:\*\* Klymb AI Vibe Code Hackathon  
 
-### 3. Testing and Debugging
-- Developed unit and API tests.
-- Investigated policy conflicts and evidence selection issues.
-- Used test results to identify and resolve implementation problems.
-- Verified the backend through direct API requests.
+# \*\*Problem Statement:\*\* Context War
 
-### 4. Frontend Development
-- Received guidance on React component structure and state management.
-- Integrated the frontend with the FastAPI backend.
-- Implemented investigation, evidence graph, history and counterfactual interfaces.
-- Debugged API integration.
+# 
 
-### 5. Documentation and Deployment
-- Received assistance preparing project documentation.
-- Prepared the README and MIT License.
-- Planned deployment using Render and Vercel.
+# \## AI Tools Used
 
-## Representative AI Prompts
+# ChatGPT (OpenAI)
 
-The following are representative examples of prompts used during development:
+# 
 
-1. Help design an adversarial evidence intelligence engine for the Context War problem statement.
-2. Help implement a FastAPI backend with deterministic decision-making.
-3. Help resolve policy conflicts using authority, status and effective dates.
-4. Help implement minimal evidence selection with a maximum of five document IDs.
-5. Help create an evidence graph connecting source records to final decisions.
-6. Help write unit tests for conflicting policies, corrections and missing information.
-7. Help integrate a React frontend with a FastAPI backend.
-8. Help debug API responses and frontend integration.
-9. Help prepare project documentation and deployment configuration.
+# \## Purpose of AI Assistance
 
-## Development Transparency
+# 
 
-AI was used as a development assistant for guidance, implementation support, debugging, testing and documentation.
+# AI assistance was used throughout development for the following activities:
 
-The project code was integrated and tested by the developer. AI assistance does not replace the developer's responsibility for reviewing and validating the implementation.
+# 
+
+# 1\. \*\*Project Planning\*\*
+
+# &#x20;  - Brainstorming the solution architecture.
+
+# &#x20;  - Breaking the Context War problem into backend, frontend, evidence evaluation, and deployment components.
+
+# 
+
+# 2\. \*\*Backend Development\*\*
+
+# &#x20;  - Assistance with FastAPI endpoint implementation.
+
+# &#x20;  - Designing document models and decision logic.
+
+# &#x20;  - Implementing policy resolution and evidence selection.
+
+# 
+
+# 3\. \*\*Decision Engine\*\*
+
+# &#x20;  - Developing logic to identify conflicting documents.
+
+# &#x20;  - Handling final policies, draft policies, and official corrections.
+
+# &#x20;  - Extracting CGPA and backlog information from plain-text documents.
+
+# &#x20;  - Producing explainable eligibility decisions.
+
+# 
+
+# 4\. \*\*Frontend Development\*\*
+
+# &#x20;  - Assistance with React component structure and UI implementation.
+
+# &#x20;  - Improving the visual design and user experience.
+
+# &#x20;  - Connecting the frontend to the backend API.
+
+# 
+
+# 5\. \*\*Testing and Debugging\*\*
+
+# &#x20;  - Identifying and fixing implementation errors.
+
+# &#x20;  - Creating automated test cases.
+
+# &#x20;  - Testing conflicting policies and academic records.
+
+# &#x20;  - Verifying the official Nexa challenge example.
+
+# &#x20;  - Achieving 23 passing backend tests.
+
+# 
+
+# 6\. \*\*Deployment\*\*
+
+# &#x20;  - Assistance with configuring Render and Vercel.
+
+# &#x20;  - Troubleshooting API connectivity and CORS.
+
+# &#x20;  - Verifying the deployed API using PowerShell requests.
+
+# 
+
+# \## Representative Prompts Used
+
+# 
+
+# The following are representative summaries of prompts used during development, not a verbatim transcript:
+
+# 
+
+# \- Help design an evidence intelligence engine for the Context War problem statement.
+
+# \- Implement a FastAPI backend for document-based eligibility decisions.
+
+# \- Develop logic to resolve conflicting policies and official corrections.
+
+# \- Extract CGPA and active backlog information from plain-text evidence.
+
+# \- Create automated tests for conflicting and incomplete evidence.
+
+# \- Debug backend and frontend integration issues.
+
+# \- Help deploy the FastAPI backend and React frontend.
+
+# \- Verify the official Nexa challenge case against the live API.
+
+# 
+
+# \## Human Contribution
+
+# 
+
+# The project direction, problem selection, development decisions, integration, testing, debugging verification, and deployment activities were carried out by the project participant with AI assistance.
+
+# 
+
+# AI-generated suggestions and code were reviewed, tested, and adapted during development.
+
+# 
+
+# \## Final Verification
+
+# 
+
+# \- Backend automated tests: \*\*23 passed\*\*
+
+# \- Official Nexa example: \*\*Verified\*\*
+
+# \- Backend deployment: \*\*Render\*\*
+
+# \- Frontend deployment: \*\*Vercel\*\*
+
+# \- Source repository: \*\*GitHub\*\*
+
+# 
+
+# \*\*Project tagline:\*\* Don't trust the answer. Verify the proof.
+
