@@ -27,12 +27,21 @@ def resolve_documents(documents: list[Document]) -> list[Document]:
 
 def _policy_rank(document: Document) -> tuple:
     """Rank policies by publication status, authority and effective date."""
+    status = document.status.lower()
+    text = document.text.lower()
+
+    # Explicit status labels in policy text override the default status.
+    if re.search(r"\bdraft\b", text):
+        status = "draft"
+    elif re.search(r"\bfinal\b", text):
+        status = "final"
+
     status_rank = {
         "final": 3,
         "published": 3,
         "active": 2,
         "draft": 1
-    }.get(document.status.lower(), 0)
+    }.get(status, 0)
 
     authority_rank = {
         "government": 4,
@@ -66,6 +75,7 @@ def extract_policy_threshold(document: Document) -> float | None:
 
     patterns = [
         r"(?:minimum|min\.?)\s*(?:CGPA|GPA)\s*(?:required)?\s*(?:is|of|:)?\s*(\d+(?:\.\d+)?)",
+        r"(?:CGPA|GPA)\s+of\s+(?:at least|no less than)\s*(\d+(?:\.\d+)?)",
         r"(?:CGPA|GPA)\s*(?:must be|should be|at least|>=|greater than or equal to)\s*(\d+(?:\.\d+)?)"
     ]
 

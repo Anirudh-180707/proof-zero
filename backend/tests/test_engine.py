@@ -271,3 +271,18 @@ def test_equal_authority_text_only_policy_conflict():
     assert decision == Decision.INSUFFICIENT_INFO
     assert "P1" in evidence
     assert "P2" in evidence
+
+def test_official_nexa_plain_text_case():
+    docs = [
+        Document(id="D1", text="Nexa drive policy (final): CGPA of at least 7.0 and zero active backlogs."),
+        Document(id="D2", text="Nexa drive policy (draft): CGPA of at least 7.5."),
+        Document(id="D3", text="Official transcript, Asha: CGPA 7.2."),
+        Document(id="D4", text="Message from a senior: Nexa now needs a CGPA of 8.0."),
+        Document(id="D5", text="Exam cell record, Asha: no active backlogs.")
+    ]
+
+    decision, evidence, _ = make_decision(docs)
+
+    assert decision == Decision.ELIGIBLE
+    assert evidence == ["D1", "D3", "D5"]
+
