@@ -193,7 +193,14 @@ def evaluate(documents: list[Document]):
         return (
             Decision.INSUFFICIENT_INFO,
             [doc.id for doc in policies[:5]],
-            "Equally authoritative policies contain conflicting CGPA requirements."
+            "Equally authoritative policies contain conflicting or incomplete CGPA requirements."
+        )
+
+    if policy and extract_policy_threshold(policy) is None:
+        return (
+            Decision.INSUFFICIENT_INFO,
+            [policy.id],
+            "The effective policy does not specify the required minimum CGPA."
         )
 
     cgpa_record, cgpa_conflict, competing_cgpa = (
@@ -280,4 +287,5 @@ def make_decision(documents: list[Document]):
         )
 
     return decision, evidence, explanation
+
 

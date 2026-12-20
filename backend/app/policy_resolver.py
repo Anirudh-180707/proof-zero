@@ -105,8 +105,11 @@ def select_effective_policy(
         for policy in equally_ranked
     ]
 
-    # Equally ranked policies must all provide the same readable threshold.
-    # Missing or conflicting values make the effective policy ambiguous.
+    # A single policy with a missing threshold is incomplete, not conflicting.
+    if len(equally_ranked) == 1:
+        return ranked[0], False
+
+    # Multiple equally ranked policies must provide matching thresholds.
     if any(threshold is None for threshold in thresholds):
         return None, True
 
@@ -114,4 +117,5 @@ def select_effective_policy(
         return None, True
 
     return ranked[0], False
+
 
