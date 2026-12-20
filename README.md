@@ -113,12 +113,13 @@ Possible decisions:
 
 ## Deployment
 
-Planned deployment:
-- Frontend: Vercel
-- Backend: Render
+PROOF//ZERO is deployed and publicly accessible.
 
-Deployment URLs will be added after successful deployment.
+- **Frontend:** https://proof-zero.vercel.app
+- **Backend API:** https://proof-zero-api.onrender.com
+- **API Documentation:** https://proof-zero-api.onrender.com/docs
 
+The frontend is hosted on Vercel and the FastAPI backend is hosted on Render.
 ## Hackathon
 
 Built for the Klymb AI Vibe Code Hackathon under the Context War problem statement.
@@ -130,3 +131,5 @@ AI assistance was used for implementation guidance, debugging, testing, and docu
 ## License
 
 This project is licensed under the MIT License.
+
+
